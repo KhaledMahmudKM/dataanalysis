@@ -6,8 +6,13 @@
   "version": "1.0",
   "description": "A concise practical guide to Data Analysis.",
   "homeUrl": "https://khaledmahmudkm.github.io/stacks/",
+  "url": "https://khaledmahmudkm.github.io/DataAnalysis/",
   "logo": "logo.svg",
   "math": false,
   "palette": "lagoon",
-  "_comment": "palette options are: moss, harbor, lagoon, sepia, clay"
+  "_comment": "palette options are: moss, harbor, lagoon, sepia, clay",
+  "stacks": {
+    "type": "book",
+    "summary":"A concise practical guide to Data Analysis."
+  }
 }
